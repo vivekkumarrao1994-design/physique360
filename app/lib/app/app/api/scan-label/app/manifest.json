@@ -1,0 +1,9 @@
+{
+  "name": "Physique360",
+  "short_name": "Physique360",
+  "description": "Your personal fitness and nutrition tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d0b",
+  "theme_color": "#090d0b"
+}
